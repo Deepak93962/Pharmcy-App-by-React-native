@@ -73,3 +73,17 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Extra environment and secrets
+.env
+*.jks
+*.p12
+*.pem
+*.mobileprovision
+
+# IDE specific
+.vscode/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
